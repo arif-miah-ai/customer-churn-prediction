@@ -1,0 +1,5 @@
+{
+    "model__learning_rate": 0.01,
+    "model__iterations": 100,
+    "model__depth": 4
+}

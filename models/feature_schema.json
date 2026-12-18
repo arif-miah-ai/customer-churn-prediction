@@ -1,0 +1,185 @@
+{
+    "gender": {
+        "type": "category",
+        "values": [
+            "Female",
+            "Male"
+        ]
+    },
+    "age": {
+        "type": "number",
+        "min": 18.0,
+        "max": 74.0,
+        "default": 46.0
+    },
+    "customer_segment": {
+        "type": "category",
+        "values": [
+            "SME",
+            "Individual",
+            "Enterprise"
+        ]
+    },
+    "tenure_months": {
+        "type": "number",
+        "min": 1.0,
+        "max": 59.0,
+        "default": 30.0
+    },
+    "signup_channel": {
+        "type": "category",
+        "values": [
+            "Referral",
+            "Web",
+            "Mobile"
+        ]
+    },
+    "contract_type": {
+        "type": "category",
+        "values": [
+            "Monthly",
+            "Quarterly",
+            "Yearly"
+        ]
+    },
+    "monthly_logins": {
+        "type": "number",
+        "min": 0.0,
+        "max": 54.0,
+        "default": 20.0
+    },
+    "weekly_active_days": {
+        "type": "number",
+        "min": 0.0,
+        "max": 7.0,
+        "default": 4.0
+    },
+    "avg_session_time": {
+        "type": "number",
+        "min": 1.0,
+        "max": 41.99641122063896,
+        "default": 15.241781212754582
+    },
+    "features_used": {
+        "type": "number",
+        "min": 1.0,
+        "max": 15.0,
+        "default": 5.0
+    },
+    "usage_growth_rate": {
+        "type": "number",
+        "min": -0.58,
+        "max": 0.54,
+        "default": 0.02
+    },
+    "last_login_days_ago": {
+        "type": "number",
+        "min": 0.0,
+        "max": 80.0,
+        "default": 6.0
+    },
+    "monthly_fee": {
+        "type": "number",
+        "min": 10.0,
+        "max": 100.0,
+        "default": 30.0
+    },
+    "total_revenue": {
+        "type": "number",
+        "min": 10.0,
+        "max": 5900.0,
+        "default": 720.0
+    },
+    "payment_method": {
+        "type": "category",
+        "values": [
+            "Card",
+            "PayPal",
+            "Bank Transfer"
+        ]
+    },
+    "payment_failures": {
+        "type": "number",
+        "min": 0.0,
+        "max": 5.0,
+        "default": 0.0
+    },
+    "discount_applied": {
+        "type": "category",
+        "values": [
+            "No",
+            "Yes"
+        ]
+    },
+    "price_increase_last_3m": {
+        "type": "category",
+        "values": [
+            "Yes",
+            "No"
+        ]
+    },
+    "support_tickets": {
+        "type": "number",
+        "min": 0.0,
+        "max": 7.0,
+        "default": 1.0
+    },
+    "avg_resolution_time": {
+        "type": "number",
+        "min": 1.0,
+        "max": 60.44305519417783,
+        "default": 23.979300589030643
+    },
+    "complaint_type": {
+        "type": "category",
+        "values": [
+            "Technical",
+            "Service",
+            "Billing"
+        ]
+    },
+    "csat_score": {
+        "type": "number",
+        "min": 1.0,
+        "max": 5.0,
+        "default": 4.0
+    },
+    "escalations": {
+        "type": "number",
+        "min": 0.0,
+        "max": 4.0,
+        "default": 0.0
+    },
+    "email_open_rate": {
+        "type": "number",
+        "min": 0.1,
+        "max": 0.9,
+        "default": 0.5
+    },
+    "marketing_click_rate": {
+        "type": "number",
+        "min": 0.01,
+        "max": 0.5,
+        "default": 0.25
+    },
+    "nps_score": {
+        "type": "number",
+        "min": -100.0,
+        "max": 100.0,
+        "default": 19.0
+    },
+    "survey_response": {
+        "type": "category",
+        "values": [
+            "Neutral",
+            "Satisfied",
+            "Unsatisfied"
+        ]
+    },
+    "referral_count": {
+        "type": "number",
+        "min": 0.0,
+        "max": 6.0,
+        "default": 1.0
+    }
+}
